@@ -1,4 +1,4 @@
-# Nandai Jewels (Destiny)
+# Nandai AI
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,15 +64,15 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Nandai Jewels (Destiny) offers a macOS AI studio and a suite of browser‑based tools that provide market telemetry, SEO, citation verification, post‑quantum security scanning, and a range of creative utilities. The public API at /.well-known/openapi.json exposes product pricing, market data feeds from public DEXes and central‑bank sources, and tool endpoints for automated workflows, all with source attribution and integrity checks.
+Nandai Jewels is a company in Victoria, British Columbia that publishes Destiny, a macOS AI studio, and a set of browser studios. Its public API serves attributed market data that may be redistributed, SEO and site speed audits, citation checks, website quotes, pricing data and prepaid API credits. Most operations need no account. The same host runs an anonymous MCP server with verification tools, and publishes an A2A agent card and Arazzo workflows.
 
-**Areas:** AI Studios · PDF Tools · CAD · SEO · Financial Tools · Post‑Quantum Security · Market Data · Citation Verification
+**Areas:** AI Studios · PDF Tools · CAD · SEO · Financial-Tools · Post-Quantum Security · Market Data · Citation Verification · MCP
 
-## Nandai Jewels (Destiny) on APIs.io
+## Nandai AI on APIs.io
 
-Everything profiled for Nandai Jewels (Destiny) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/nandai-org/](https://apis.io/providers/nandai-org/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Nandai AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/nandai-org/](https://apis.io/providers/nandai-org/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (7)
 
 - [Nandai Jewels (Destiny) Billing API](https://apis.io/apis/nandai-org/nandai-org-billing-api/) — Public plan catalog, currency, and zero-card 14-day trial policy
 - [Nandai Jewels (Destiny) Discovery API](https://apis.io/apis/nandai-org/nandai-org-discovery-api/) — Capabilities, benchmarks, Entity Graph, MCP manifest, and signed macOS OTA appcast
@@ -80,70 +80,121 @@ Everything profiled for Nandai Jewels (Destiny) is published on APIs.io rather t
 - [Nandai Jewels (Destiny) Markets API](https://apis.io/apis/nandai-org/nandai-org-markets-api/) — Commercial-redistributable multi-asset market quotes, symbols, and OHLCV candles
 - [Nandai Jewels (Destiny) MCP API](https://apis.io/apis/nandai-org/nandai-org-mcp-api/) — Remote stateless zero-auth Streamable-HTTP Model Context Protocol (MCP) endpoint exposing 64 deterministic verification tools
 - [Nandai Jewels (Destiny) SEO API](https://apis.io/apis/nandai-org/nandai-org-seo-api/) — Technical SEO, Schema.org JSON-LD, and llms.txt deep auditing
+- [Nandai Jewels (Destiny) Studio API](https://apis.io/apis/nandai-org/nandai-org-studio-api/) — Site speed test with a timing waterfall and grade, and itemized website fix or rebuild quotes.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### Arazzo workflows (1)
+
+Multi-step workflows that chain operations into a business task.
+
+- [Nandai AI (Destiny by Nandai Jewels) Public Agent Workflows](https://apis.io/arazzos/nandai-org/nandai-org-agent-workflows/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Nandai Jewels (Destiny) Agentic Access](https://apis.io/agentic-access/nandai-org/nandai-org-agentic-access/)
+- [Nandai AI Agentic Access](https://apis.io/agentic-access/nandai-org/nandai-org-agentic-access/)
+
+#### JSON Schema (28)
+
+The data models the API reads and writes.
+
+- [A2aAgentCardResponse](https://apis.io/schemas/nandai-org/nandai-org-a2a-agent-card-response/)
+- [AgentNavigationMapResponse](https://apis.io/schemas/nandai-org/nandai-org-agent-navigation-map-response/)
+- [AgentTopupSpecResponse](https://apis.io/schemas/nandai-org/nandai-org-agent-topup-spec-response/)
+- [BillingCheckoutRequest](https://apis.io/schemas/nandai-org/nandai-org-billing-checkout-request/)
+- [BillingConfigResponse](https://apis.io/schemas/nandai-org/nandai-org-billing-config-response/)
+- [ControlHubHealthResponse](https://apis.io/schemas/nandai-org/nandai-org-control-hub-health-response/)
+- [FrontierEnginesHealthResponse](https://apis.io/schemas/nandai-org/nandai-org-frontier-engines-health-response/)
+- [HtmlDocumentResponse](https://apis.io/schemas/nandai-org/nandai-org-html-document-response/)
+- [MarketCandlesResponse](https://apis.io/schemas/nandai-org/nandai-org-market-candles-response/)
+- [MarketQuotesResponse](https://apis.io/schemas/nandai-org/nandai-org-market-quotes-response/)
+- [MarketSymbolsResponse](https://apis.io/schemas/nandai-org/nandai-org-market-symbols-response/)
+- [MarketsHealthResponse](https://apis.io/schemas/nandai-org/nandai-org-markets-health-response/)
+- [McpJsonRpcRequest](https://apis.io/schemas/nandai-org/nandai-org-mcp-json-rpc-request/)
+- [McpJsonRpcResponse](https://apis.io/schemas/nandai-org/nandai-org-mcp-json-rpc-response/)
+- [McpManifestResponse](https://apis.io/schemas/nandai-org/nandai-org-mcp-manifest-response/)
+- [McpMetadataResponse](https://apis.io/schemas/nandai-org/nandai-org-mcp-metadata-response/)
+- [McpSseEventStream](https://apis.io/schemas/nandai-org/nandai-org-mcp-sse-event-stream/)
+- [MessagingHealthResponse](https://apis.io/schemas/nandai-org/nandai-org-messaging-health-response/)
+- [NewsAndSeoHealthResponse](https://apis.io/schemas/nandai-org/nandai-org-news-and-seo-health-response/)
+- [PricingTcoResponse](https://apis.io/schemas/nandai-org/nandai-org-pricing-tco-response/)
+- [SeoDeepAuditRequest](https://apis.io/schemas/nandai-org/nandai-org-seo-deep-audit-request/)
+- [SeoDeepAuditResponse](https://apis.io/schemas/nandai-org/nandai-org-seo-deep-audit-response/)
+- [StudioSiteSpeedRequest](https://apis.io/schemas/nandai-org/nandai-org-studio-site-speed-request/)
+- [StudioSiteSpeedResponse](https://apis.io/schemas/nandai-org/nandai-org-studio-site-speed-response/)
+- [StudioWebsiteQuoteRequest](https://apis.io/schemas/nandai-org/nandai-org-studio-website-quote-request/)
+- …and 3 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Nandai Org Context](https://apis.io/jsonld/nandai-org/nandai-org-context/)
 
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
-- [Nandai Jewels (Destiny) API Rules](https://apis.io/rules/nandai-org/nandai-org-rules/)
+- [Nandai AI API Rules](https://apis.io/rules/nandai-org/nandai-org-rules/)
 
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Nandai Jewels (Destiny) Authentication](https://apis.io/security/nandai-org/nandai-org-authentication/)
-- [Nandai Jewels (Destiny) Domain Security](https://apis.io/security/nandai-org/nandai-org-domain-security/)
-- [Nandai Jewels (Destiny) Trust Center](https://apis.io/security/nandai-org/nandai-org-trust-center/)
-- [Nandai Jewels (Destiny) Vulnerability Disclosure](https://apis.io/security/nandai-org/nandai-org-vulnerability-disclosure/)
+- [Nandai AI Authentication](https://apis.io/security/nandai-org/nandai-org-authentication/)
+- [Nandai AI Domain Security](https://apis.io/security/nandai-org/nandai-org-domain-security/)
+- [Nandai AI Trust Center](https://apis.io/security/nandai-org/nandai-org-trust-center/)
+- [Nandai AI Vulnerability Disclosure](https://apis.io/security/nandai-org/nandai-org-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Nandai Jewels (Destiny) Plans Pricing](https://apis.io/plans/nandai-org/nandai-org-plans-pricing/)
+- [Nandai AI Plans Pricing](https://apis.io/plans/nandai-org/nandai-org-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Nandai AI Rate Limits](https://apis.io/rate-limits/nandai-org/nandai-org-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://nandai.org)
-- [Documentation](https://nandai.org/.well-known/openapi.json)
+- [Documentation](https://docs.nandai.org/)
 - [Getting started](https://nandai.org/quickstart)
-- [API reference](https://nandai.org/llms.txt)
+- [API reference](https://nandai.org/openapi.json)
 - [Pricing](https://nandai.org/pricing)
 - [Sign up](https://nandai.org/signup)
+- [Support](https://nandai.org/troubleshooting)
 - [Changelog](https://nandai.org/changelog)
 - [Blog](https://nandai.org/blog)
 - [Security](https://nandai.org/security)
-- [Compliance](https://nandai.org/trust)
+- [Compliance](https://nandai.org/compliance)
 - [Terms of service](https://nandai.org/terms)
 - [Privacy policy](https://nandai.org/privacy)
 - [Status](https://status.nandai.org/)
 
 ## API Evangelist rating
 
-**Kin Score 63.3** — strong · rubric 0.30.0 · scored 2026-12-08
+**Kin Score 78.7** — exemplar · rubric 0.43.0 · scored 2026-12-28
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
-| Contract quality | 50.0 |
+| Discoverability | 78.3 |
+| Contract quality | 74.1 |
 | Contract governance | 79.1 |
-| Operational transparency | 38.1 |
-| Developer ergonomics | 58.8 |
+| Operational transparency | 62.4 |
+| Developer ergonomics | 71.4 |
 | Access clarity | 71.9 |
 
-**Agent readiness 36.9** — agent-ready
+**Agent readiness 49.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -153,11 +204,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | partial |
-| Rate Limit Signal | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | documented (partial credit) |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | flavored (partial credit) |
@@ -171,10 +222,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
-| Markdown Negotiation | na |
+| Markdown Negotiation | yes |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | full |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | partial |
 
-**Regulatory alignment 38.9** — Securities & Market Data
+**Regulatory alignment 65.6** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/nandai-org/](https://apis.io/providers/nandai-org/).
 
@@ -182,7 +241,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Nandai Jewels (Destiny): the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Nandai AI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
