@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Nandai Jewels is a company in Victoria, British Columbia that publishes Destiny, a macOS AI studio, and a set of browser studios. Its public API serves attributed market data that may be redistributed, SEO and site speed audits, citation checks, website quotes, pricing data and prepaid API credits. Most operations need no account. The same host runs an anonymous MCP server with verification tools, and publishes an A2A agent card and Arazzo workflows.
+Nandai AI (formerly Nandai Jewels) is a Victoria, BC‑based company founded by Karan Yadav that offers the Destiny macOS AI studio and a suite of web‑based AI tools. Its public API provides attributed market data, SEO audits, citation verification, website quoting, pricing information and prepaid API credits, most of which are accessible without an account. The platform also runs an anonymous MCP server exposing verification tools, publishes an A2A agent card and Arazzo workflows, and emphasizes open‑source‑friendly licensing and transparent data sourcing.
 
 **Areas:** AI Studios · PDF Tools · CAD · SEO · Financial-Tools · Post-Quantum Security · Market Data · Citation Verification · MCP
 
@@ -91,6 +91,13 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Multi-step workflows that chain operations into a business task.
 
 - [Nandai AI (Destiny by Nandai Jewels) Public Agent Workflows](https://apis.io/arazzos/nandai-org/nandai-org-agent-workflows/)
+
+#### MCP servers (2)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [io.github.karany97/destiny](https://apis.io/servers/nandai-org/io-github-karany97-destiny/)
+- [Moved to /providers/nandai-org/](https://apis.io/servers/nandai-org/nandai-org-mcp-yml/)
 
 #### Agentic access (1)
 
@@ -183,23 +190,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 78.7** — exemplar · rubric 0.43.0 · scored 2026-12-28
+**Kin Score 75.3** — exemplar · rubric 0.43.0 · scored 2026-12-26
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.3 |
-| Contract quality | 74.1 |
-| Contract governance | 79.1 |
-| Operational transparency | 62.4 |
-| Developer ergonomics | 71.4 |
-| Access clarity | 71.9 |
+| Contract quality | 84.4 |
+| Contract governance | 22.0 |
+| Operational transparency | 64.3 |
+| Developer ergonomics | 72.1 |
+| Access clarity | 74.5 |
 
-**Agent readiness 49.8** — agent-ready (gated down from agent-native)
+**Agent readiness 46.1** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
